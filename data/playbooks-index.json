@@ -66,6 +66,18 @@
       "file": "playbooks/07-carrier-star-71-forwarding-cards.md",
       "title": "US Carrier *71 Conditional Call Forwarding Pocket Cards",
       "lang": "en-US"
+    },
+    {
+      "id": "08",
+      "file": "playbooks/08-podium-contract-cancellation-and-number-porting-checklist.md",
+      "title": "12-Month Contract Cancellation Notice & Phone-Number Safety Checklist",
+      "lang": "en-US"
+    },
+    {
+      "id": "09",
+      "file": "playbooks/09-answering-service-hidden-overage-audit-sheet.md",
+      "title": "6-Vendor Contractor Answering Service Hidden Overage Audit Sheet (2026)",
+      "lang": "en-US"
     }
   ]
 }
