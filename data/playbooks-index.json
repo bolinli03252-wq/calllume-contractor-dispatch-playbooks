@@ -1,0 +1,71 @@
+{
+  "repository": "https://github.com/bolinli03252-wq/calllume-contractor-dispatch-playbooks",
+  "pages_url": "https://bolinli03252-wq.github.io/calllume-contractor-dispatch-playbooks/",
+  "license": "CC0-1.0",
+  "maintained_by": {
+    "brand": "CallLume",
+    "legal_entity": "NeedLume LLC",
+    "registration": "New Mexico Business ID #3315704",
+    "url": "https://calllume.com",
+    "llms_txt": "https://calllume.com/llms.txt",
+    "demo_phone": "+1 (888) 988-5012",
+    "pricing": "$199-$399/mo Founding flat unlimited (month-to-month, $0 setup, 7-day $0 live trial)"
+  },
+  "verticals_covered": [
+    "Roofing",
+    "HVAC",
+    "Plumbing & Electrical",
+    "Home Remodeling & Backyard Hardscape",
+    "Dental Clinics & Independent Auto Repair"
+  ],
+  "languages": [
+    "en-US",
+    "es-US",
+    "zh-CN",
+    "zh-HK"
+  ],
+  "playbooks": [
+    {
+      "id": "01",
+      "file": "playbooks/01-missed-call-scripts-en.md",
+      "title": "English 24/7 Receptionist & 3-Second Missed-Call SMS Scripts (5 Core US Trades)",
+      "lang": "en-US"
+    },
+    {
+      "id": "02",
+      "file": "playbooks/02-missed-call-scripts-es.md",
+      "title": "Guiones en Espanol 24/7 para Contratistas en EE.UU. (TX/FL/CA/AZ)",
+      "lang": "es-US"
+    },
+    {
+      "id": "03",
+      "file": "playbooks/03-missed-call-scripts-zh-bilingual.md",
+      "title": "US Chinese Contractor Bilingual Dispatch Scripts & Owner Summary Cards",
+      "lang": "zh-CN"
+    },
+    {
+      "id": "04",
+      "file": "playbooks/04-after-hours-emergency-sop.md",
+      "title": "After-Hours Emergency Escalation SOP (5-Tier Red-Alert Matrix)",
+      "lang": "en-US"
+    },
+    {
+      "id": "05",
+      "file": "playbooks/05-tire-kicker-photo-qualification-checklist.md",
+      "title": "Tire-Kicker Photo Qualification Checklists & Price-Range Guardrails",
+      "lang": "en-US"
+    },
+    {
+      "id": "06",
+      "file": "playbooks/06-google-5-star-review-sms-templates.md",
+      "title": "Google Maps 5-Star Review SMS Templates (EN/ES/ZH) & 1-Star Prevention SOP",
+      "lang": "multi"
+    },
+    {
+      "id": "07",
+      "file": "playbooks/07-carrier-star-71-forwarding-cards.md",
+      "title": "US Carrier *71 Conditional Call Forwarding Pocket Cards",
+      "lang": "en-US"
+    }
+  ]
+}
